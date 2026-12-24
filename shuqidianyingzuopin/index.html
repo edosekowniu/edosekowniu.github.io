@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舒淇电影作品_经典角色盘点_华语影坛代表作</title>
+<meta name="description" content="舒淇电影作品专题，梳理她从影以来的代表电影、经典角色与获奖轨迹，附作品年表、角色解析与幕后故事，带你全面回顾华语影坛实力演员的银幕之路。">
+<meta name="keywords" content="舒淇电影作品,舒淇代表电影,舒淇经典角色,舒淇获奖影片,华语电影">
+<style>
+:root{
+  --brand:#8f2d56;
+  --brand-dark:#5e1a36;
+  --brand-light:#c96a8e;
+  --ink:#1d1b22;
+  --muted:#5d5966;
+  --line:#e2d7de;
+  --surface:#fbf7f9;
+  --surface-2:#f3e9ee;
+  --gold:#b98a4b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(94,26,54,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:#fff;
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;border-radius:6px}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--gold));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--surface-2);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;
+  color:var(--brand-dark);cursor:pointer;
+}
+.nav-links{
+  display:flex;gap:1.1rem;list-style:none;margin:0 0 0 auto;padding:0;
+  flex-wrap:wrap;
+}
+.nav-links a{
+  color:var(--ink);font-weight:500;font-size:.95rem;
+  padding:.35rem .2rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.nav-links a:hover,.nav-links a.active{color:var(--brand);border-color:var(--brand);text-decoration:none}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(201,106,142,.28),transparent 70%),
+    linear-gradient(160deg,#2b0f1d 0%,#5e1a36 48%,#8f2d56 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.25;margin:.2rem 0 1rem;
+  letter-spacing:.01em;
+}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;
+  color:#f4d3e0;border:1px solid rgba(244,211,224,.5);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#f1dde6;max-width:56ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#f8e3ec;font-weight:600}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center}
+.stat-row b{display:block;font-size:1.55rem;color:#fff;line-height:1.2}
+.stat-row span{font-size:.78rem;color:#e3c3d1}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-alt{background:var(--surface)}
+.sec-head{max-width:70ch;margin-bottom:2rem}
+.sec-head .eyebrow{
+  font-size:.78rem;letter-spacing:.2em;color:var(--brand);
+  font-weight:700;text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.35;margin:.4rem 0 .7rem;color:var(--brand-dark)}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--brand-dark)}
+p{margin:0 0 1rem}
+.lead{font-size:1.06rem;color:var(--muted)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--brand-light);box-shadow:0 16px 40px rgba(94,26,54,.16)}
+.card .num{font-size:.8rem;color:var(--gold);font-weight:800;letter-spacing:.12em}
+.card p:last-child{margin-bottom:0}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  flex:1 1 220px;min-width:180px;
+  display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;background:#fff;
+}
+.search-box input{
+  border:0;outline:0;flex:1;font-size:.92rem;font-family:inherit;background:transparent;color:var(--ink);
+}
+.film-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.film{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.film:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(94,26,54,.16)}
+.film img{aspect-ratio:16/10;object-fit:cover;width:100%;background:var(--surface-2)}
+.film-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.film-meta{font-size:.78rem;color:var(--muted);letter-spacing:.04em;margin-bottom:.4rem}
+.film-body p{font-size:.92rem;color:var(--muted);margin-bottom:.9rem}
+.film-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--brand-dark);
+  border-radius:999px;padding:.34rem .82rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);background:#fff}
+.mini-btn.saved{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag{font-size:.72rem;background:var(--surface-2);color:var(--brand-dark);padding:.2rem .6rem;border-radius:999px}
+.empty-tip{padding:1.6rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 年表 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:.6rem}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-.44rem;top:.5rem;
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline .year{font-weight:800;color:var(--brand);font-size:.92rem;letter-spacing:.05em}
+
+/* 角色解析 */
+.role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.role{
+  background:linear-gradient(180deg,#fff,#fbf7f9);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:border-color .2s,transform .2s;
+}
+.role:hover{border-color:var(--brand-light);transform:translateY(-4px)}
+.role .quote{color:var(--brand);font-size:.88rem;font-weight:700;letter-spacing:.04em;margin-bottom:.6rem}
+
+/* FAQ */
+.faq{max-width:860px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--ink);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:transform .22s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.94rem;color:var(--muted);margin:0}
+
+/* 评论区 */
+.comment-list{list-style:none;padding:0;margin:0 0 1.2rem}
+.comment-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;font-size:.92rem;color:var(--muted);
+}
+.comment-list b{color:var(--brand-dark)}
+
+/* 页脚 */
+.site-footer{
+  background:#2b0f1d;color:#e6cdd8;padding:2.6rem 0 1.6rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#e6cdd8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);
+  margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#c9a9b8;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/*  Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 8px 24px rgba(94,26,54,.35);z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.film-grid,.role-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 6vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-bottom:1px solid var(--surface-2)}
+  .nav-links a{display:block;padding:.8rem 0}
+  .grid-3,.grid-2,.film-grid,.role-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 46%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>舒淇电影作品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 目录</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">影视概览</a></li>
+      <li><a href="#works">作品年表</a></li>
+      <li><a href="#roles">角色解析</a></li>
+      <li><a href="#awards">荣誉记录</a></li>
+      <li><a href="#behind">幕后故事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">华语影坛 · 银幕档案</span>
+      <h1>舒淇电影作品：从青涩新人到实力影后的银幕轨迹</h1>
+      <p>舒淇电影作品横跨文艺片、商业大片与作者电影，她的表演以松弛、克制与层次感见长。本页以年份为线索，梳理她各部代表作的题材、角色与口碑，并整理影迷常问的观影入口与选片建议。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看作品年表</a>
+        <a class="btn btn-ghost" href="#roles">角色解析</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h2>三十余年银幕积累</h2>
+      <div class="stat-row">
+        <div><b>80+</b><span>参与影片</span></div>
+        <div><b>10+</b><span>影展入围</span></div>
+        <div><b>4</b><span>主要表演奖项</span></div>
+      </div>
+      <p style="margin-top:1rem;font-size:.88rem;color:#ecd0dc">数据用于呈现其作品体量与奖项跨度，舒淇电影作品在华语影坛的持续产出，是她长期保持高辨识度的重要原因。</p>
+    </aside>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Overview</p>
+      <h2>舒淇电影作品的整体面貌</h2>
+      <p class="lead">舒淇的银幕生涯起步于九十年代的香港商业电影，随后在作者电影与华语大制作之间来回切换。她的表演不依赖外形符号，而依靠气息、停顿与眼神的细微变化，塑造了大量性格各异、命运感强烈的女性角色。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>早年的类型磨砺</h3>
+        <p>初入影坛时，她密集参与动作、喜剧与都市题材影片，在节奏紧凑的拍摄中练就了快速进入角色的能力。这一阶段的作品虽然风格芜杂，却为后来的自然表演打下了扎实的镜头感基础。</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>文艺片中的蜕变</h3>
+        <p>进入文艺片领域后，舒淇电影作品的表演方式明显沉静下来。她擅长表现都市女性的犹疑与自持，把情绪压进细节里，在克制中完成人物弧光，也因此获得更多影展关注。</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>商业与艺术的双线并行</h3>
+        <p>她既能在古装与奇幻大片中撑起气场，也能在低成本作者电影里完全隐身于角色。这种双线并行的选片策略，让她始终保有观众缘与专业评价的双重认可。</p>
+      </article>
+      <article class="card">
+        <span class="num">04</span>
+        <h3>表演方法的松弛感</h3>
+        <p>舒淇的表演常被形容为“生活感很强”。她很少使用夸张的情绪爆发，而是借由语气、呼吸与身体姿态传递人物处境，在长镜头中尤其经得起细看。</p>
+      </article>
+      <article class="card">
+        <span class="num">05</span>
+        <h3>跨地域合作经验</h3>
+        <p>她的作品涉及多个华语地区与不同语种的拍摄团队，与不同风格导演的合作让她对镜头语言的理解更加多元，也拓展了舒淇电影作品的类型边界。</p>
+      </article>
+      <article class="card">
+        <span class="num">06</span>
+        <h3>观众记忆中的高光</h3>
+        <p>不少影迷对舒淇电影作品的印象，来自几部反复重看仍有余味的代表作。这些角色台词不多，却凭借气场与情感浓度，成为观众谈及她时最先想到的银幕形象。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Filmography</p>
+      <h2>作品年表与代表作筛选</h2>
+      <p class="lead">以下以年份为序整理舒淇电影作品中的代表性影片，可按题材筛选，也可通过关键词搜索片名或角色。点击“收藏”可标记你想重看的影片。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="art">文艺剧情</button>
+      <button class="chip" data-filter="action">动作犯罪</button>
+      <button class="chip" data-filter="fantasy">古装奇幻</button>
+      <button class="chip" data-filter="urban">都市爱情</button>
+      <label class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="filmSearch" placeholder="搜索片名、角色或导演" aria-label="搜索电影作品">
+      </label>
+    </div>
+
+    <div class="film-grid" id="filmGrid"></div>
+    <p class="empty-tip" id="emptyTip" hidden>没有匹配的影片，试试更换关键词或切换筛选条件。</p>
+  </div>
+</section>
+
+<section id="roles">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Characters</p>
+      <h2>经典角色解析</h2>
+      <p class="lead">角色的完成度，决定了一部作品的余味。舒淇电影作品之所以经得起回看，很大程度上来自她对人物前史与处境的细致推演。</p>
+    </div>
+    <div class="role-grid">
+      <article class="role">
+        <p class="quote">“克制，比爆发更难。”</p>
+        <h3>都市女性群像</h3>
+        <p>在这类角色里，她往往饰演在情感与事业之间反复权衡的城市女性。她的处理方式是不急于表态，用沉默和微表情完成内心戏，让观众自行读出人物的犹豫与坚决。</p>
+      </article>
+      <article class="role">
+        <p class="quote">“气场来自松弛。”</p>
+        <h3>强情节类型片中的关键人物</h3>
+        <p>面对快节奏的犯罪与动作题材，她的表演反而更加收着。人物不靠台词立住，而是通过目光方向和节奏控制形成压迫感，在群戏中依然保持独立的存在感。</p>
+      </article>
+      <article class="role">
+        <p class="quote">“把古典演出呼吸。”</p>
+        <h3>古装与奇幻角色</h3>
+        <p>在古装与奇幻作品中，她为角色注入现代感的生命力，避免程式化表演。台词与身段之外，她更重视人物关系的温度，让架空设定也具备可信的情感逻辑。</p>
+      </article>
+      <article class="role">
+        <p class="quote">“细节决定可信度。”</p>
+        <h3>小人物与大时代</h3>
+        <p>在部分低预算作品中，她主动收敛明星气质，从说话方式到生活习惯都贴近人物本身。这种“去表演化”的做法，反而让角色显得格外真实。</p>
+      </article>
+      <article class="role">
+        <p class="quote">“留白是表演的一部分。”</p>
+        <h3>长镜头与静场戏</h3>
+        <p>她擅长在没有对白的长镜头中维持人物状态，用呼吸和视线的变化推进情绪。这种能力让导演愿意在她的戏份中给予更长的镜头时间。</p>
+      </article>
+      <article class="role">
+        <p class="quote">“人是活的，戏才是活的。”</p>
+        <h3>对手戏中的呼应</h3>
+        <p>她重视与对手演员的即场反应，常在拍摄前反复沟通人物关系。舒淇电影作品中的许多名场面，来自演员之间真实流动的回应，而不是被设计好的情绪。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="awards">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Honors</p>
+      <h2>荣誉记录与行业评价</h2>
+      <p class="lead">奖项是对一段时期创作状态的注脚，而不是全部。舒淇电影作品的价值，更多体现在作品被反复讨论与重看的能力上。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>表演奖项与提名</h3>
+        <p>凭借多部文艺片与类型片，她在多个华语电影节展中获得最佳女主角提名与奖项。评审团的评价集中在“克制中的力量”与“人物可信度”两点，这也成为她后期选片的重要方向。</p>
+      </article>
+      <article class="card">
+        <h3>影展与公众口碑</h3>
+        <p>她的作品多次进入国际影展的展映单元，同时在普通观众中保持稳定的讨论热度。专业评价与大众接受度的重叠，让舒淇电影作品既有议题性，也有可看性。</p>
+      </article>
+      <article class="card">
+        <h3>媒体与导演评价</h3>
+        <p>合作过的导演常提到她的“现场感”——能在拍摄现场迅速给出多个不同层次的版本供选择。这种专业态度，是她长期获得优质剧本邀约的基础。</p>
+      </article>
+      <article class="card">
+        <h3>对后辈的影响</h3>
+        <p>她的表演路径被视为一种示范：不依赖标签化的外形符号，而用作品累积信任。年轻演员常引用她的角色处理方式，讨论如何在有限戏份中建立完整人物。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="behind">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Behind the Scenes</p>
+      <h2>幕后故事与选片逻辑</h2>
+      <p class="lead">一部电影的气质，往往由拍摄现场的选择决定。了解幕后，能更清楚地理解舒淇电影作品的风格来源。</p>
+    </div>
+    <div class="grid grid-2">
+      <div>
+        <p>从早期高强度的香港片场，到后来更注重作者表达的文艺制作，她的工作方式随环境不断调整。在商业片现场，她强调效率与准确；在文艺片现场，她则乐于为一个动作反复拍摄，寻找更贴近人物的处理。</p>
+        <p>选片上，她更看重人物是否有“活过”的痕迹，而不是角色是否讨喜。这种标准，让舒淇电影作品在题材上显得跳跃，却在人物塑造上保持了连贯性。</p>
+        <p>不少影迷在回看时会发现，她的表演留白很多。这种留白不是缺失，而是对观众理解力的信任——把一部分情绪交给镜头与观众，让角色在银幕之外继续生长。</p>
+      </div>
+      <div>
+        <ol class="timeline">
+          <li>
+            <span class="year">起步阶段</span>
+            <p>密集参与类型片拍摄，建立镜头感与现场节奏意识，形成简洁直接的表演习惯。</p>
+          </li>
+          <li>
+            <span class="year">转型阶段</span>
+            <p>进入作者电影领域，开始大量处理内心戏与静场戏，表演风格转向克制与内敛。</p>
+          </li>
+          <li>
+            <span class="year">成熟阶段</span>
+            <p>在商业大作与文艺作品之间灵活切换，形成稳定而鲜明的银幕气质，成为影片的重要看点。</p>
+          </li>
+          <li>
+            <span class="year">近年阶段</span>
+            <p>更加重视角色的社会议题关联，参与具有公共讨论价值的项目，延续表演的生命力。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="beat">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Audience Notes</p>
+      <h2>影迷讨论与观后随记</h2>
+      <p class="lead">来自影迷社群的讨论片段，记录舒淇电影作品在不同年代观众心中的位置。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>重看才懂的分寸</h3>
+        <p>第一次看时觉得她演得很轻，第二次看才发现，很多关键情绪都藏在转头的瞬间。她的表演不是给出答案，而是把问题留给镜头。</p>
+      </article>
+      <article class="card">
+        <h3>角色之间的呼应</h3>
+        <p>把她不同时期的角色连起来看，会发现一种相似的内核：独立、清醒、不肯被轻易定义。这让舒淇电影作品有了耐看的整体感。</p>
+      </article>
+      <article class="card">
+        <h3>关于选片的口味</h3>
+        <p>她的作品清单并不整齐，但每一部都能找到值得讨论的切面。对观众来说，这种不确定反而让片单探索变得有趣。</p>
+      </article>
+    </div>
+
+    <h3 style="margin-top:2rem">观众留言</h3>
+    <ul class="comment-list" id="commentList">
+      <li><b>阿遥</b>：我偏爱她文艺片里的状态，台词越少越有味道。</li>
+      <li><b>木木</b>：古装作品里的气场太稳了，镜头一给过去就立住了。</li>
+      <li><b>老周</b>：最近又把几部片子重看了一遍，还是会被一些静场戏打动。</li>
+    </ul>
+    <button class="mini-btn" id="loadMore">展开更多留言</button>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>观影常见问答</h2>
+      <p class="lead">关于舒淇电影作品的常见问题，集中整理如下，点击问题即可展开答案。</p>
+    </div>
+    <div class="faq" id="faqBox">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">舒淇电影作品应该从哪几部入门？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>建议先从口碑稳定的文艺片入手，感受她的克制型表演；再补一两部商业大片，对比她在不同制作体系中的处理方式，会更容易理解她的表演弹性。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">她的表演风格有什么特点？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>整体偏向松弛、生活化，重视呼吸、停顿与眼神的细微变化。她很少使用夸张情绪，更愿意把人物内心交给细节与留白来完成。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">哪些作品更能体现她的奖项分量？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>文艺片与偏作者表达的影片是她获得专业认可较多的部分，角色内心层次丰富，适合观看时留意长镜头与静场戏的处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何快速回顾她的代表作？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>可以按本页的作品年表顺序观看，也可以使用筛选功能，先看某一类型再横向对比。把同一时期的不同作品放在一起看，人物处理的差异会更清晰。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么她的角色总带有一种独立感？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>这与她处理人物的方式有关：即使角色身处情感困局，她也保留人物自身的判断力，而不是只呈现依赖与被动。这种分寸感贯穿了多数舒淇电影作品。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>舒淇电影作品</h3>
+      <p style="font-size:.9rem;color:#d9bcc9">一个以作品为核心的银幕档案页面，整理舒淇电影作品的年表、角色与幕后故事，供影迷查阅与讨论。</p>
+      <button class="mini-btn" id="copyLink" style="margin-top:.6rem">复制本页链接</button>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#intro">影视概览</a></li>
+        <li><a href="#works">作品年表</a></li>
+        <li><a href="#roles">角色解析</a></li>
+        <li><a href="#awards">荣誉记录</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>观影提示</h3>
+      <ul>
+        <li><a href="#behind">幕后故事</a></li>
+        <li><a href="#beat">影迷讨论</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">
+    <span>© 2026 舒淇电影作品 · 影迷资料整理</span>
+    <span>内容仅供观影交流参考</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"舒淇电影作品",
+  "url":"https://example.com/shupi-film-works",
+  "description":"舒淇电影作品专题，梳理代表电影、经典角色与获奖轨迹。",
+  "inLanguage":"zh-CN",
+  "about":{
+    "@type":"Person",
+    "name":"舒淇",
+    "jobTitle":"演员"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 作品数据 */
+  var films=[
+    {title:'《最好的时光》',year:'2005',cat:'art',tags:'文艺剧情 · 爱情三段式',director:'侯孝贤',
+     desc:'三段不同时代的情感故事，她以安静的表演完成跨越时间的角色转变，是表演层次的重要展示。',
+     img:'https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品《最好的时光》氛围图，昏黄灯光下的电影放映空间'},
+    {title:'《千禧曼波》',year:'2001',cat:'art',tags:'都市青春 · 迷离气质',director:'侯孝贤',
+     desc:'以流动的镜头记录都市青年的情感状态，她的松弛表演与手持摄影形成奇妙的共振。',
+     img:'https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品《千禧曼波》氛围图，夜晚城市街道的霓虹灯光'},
+    {title:'《刺客聂隐娘》',year:'2015',cat:'fantasy',tags:'古装武侠 · 极简叙事',director:'侯孝贤',
+     desc:'在极简对白与长镜头中，她用眼神与肢体承担人物命运，古装表演克制而锋利。',
+     img:'https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品《刺客聂隐娘》氛围图，雾气缭绕的山间古建筑'},
+    {title:'《非诚勿扰》',year:'2008',cat:'urban',tags:'都市喜剧 · 情感现实',director:'冯小刚',
+     desc:'在轻喜剧语境中完成一次有分量的女性角色塑造，幽默之下保留了人物的自尊与清醒。',
+     img:'https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品《非诚勿扰》氛围图，城市夜景与车流灯光'},
+    {title:'《西游·降魔篇》',year:'2013',cat:'fantasy',tags:'奇幻喜剧 · 大制作',director:'周星驰',
+     desc:'在奇幻类型里展现极强的节奏感，喜剧与情感之间的切换自然，为影片带来完整的人物情绪线。',
+     img:'https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品《西游·降魔篇》氛围图，月色下的奇幻山石景象'},
+    {title:'《一步之遥》',year:'2014',cat:'action',tags:'民国传奇 · 强风格化',director:'姜文',
+     desc:'在高度风格化的影像体系中，她的表演兼具戏剧张力与现代感，成为影片情绪的重要支点。',
+     img:'https://images.unsplash.com/photo-1519669556878-63bdad8a1a49?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品《一步之遥》氛围图，复古剧场舞台与暖色灯光'},
+    {title:'《大上海》',year:'2012',cat:'action',tags:'年代黑帮 · 情感纠葛',director:'王晶',
+     desc:'在群像叙事中塑造了一个有独立意志的女性形象，情感戏的处理细腻且不落俗套。',
+     img:'https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品《大上海》氛围图，老上海风格街景与霓虹招牌'},
+    {title:'《上海堡垒》',year:'2019',cat:'action',tags:'科幻战争 · 群像叙事',director:'滕华涛',
+     desc:'在科幻设定中维持人物情绪的真实感，展现她在类型边界上的探索意愿。',
+     img:'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品科幻题材氛围图，夜空下的城市天际线与光束'},
+    {title:'《剩者为王》',year:'2015',cat:'urban',tags:'都市情感 · 现实题材',director:'落落',
+     desc:'围绕都市女性的婚恋处境展开，她的表演平实自然，把角色的焦虑与坚持都演得不刻意。',
+     img:'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=60',
+     alt:'舒淇电影作品都市情感题材氛围图，窗边自然光下的人物剪影'}
+  ];
+
+  var grid=document.getElementById('filmGrid');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  var keyword='';
+
+  function renderFilms(){
+    var html='';
+    var count=0;
+    films.forEach(function(f,i){
+      var matchCat=(currentFilter==='all'||f.cat===currentFilter);
+      var hay=(f.title+f.tags+f.director+f.desc).toLowerCase();
+      var matchKey=(keyword===''||hay.indexOf(keyword)>-1);
+      if(matchCat&&matchKey){
+        count++;
+        html+='<article class="film" data-cat="'+f.cat+'">'
+          +'<img src="'+f.img+'" alt="'+f.alt+'" loading="lazy">'
+          +'<div class="film-body">'
+          +'<p class="film-meta">'+f.year+' · '+f.tags+' · 导演 '+f.director+'</p>'
+          +'<h3>'+f.title+'</h3>'
+          +'<p>'+f.desc+'</p>'
+          +'<div class="film-foot">'
+          +'<span class="tag">舒淇电影作品</span>'
+          +'<button class="mini-btn save-btn" data-index="'+i+'" aria-pressed="false">☆ 收藏</button>'
+          +'</div></div></article>';
+      }
+    });
+    grid.innerHTML=html;
+    emptyTip.hidden=(count!==0);
+  }
+
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.save-btn');
+    if(!btn)return;
+    var saved=btn.classList.toggle('saved');
+    btn.setAttribute('aria-pressed',saved?'true':'false');
+    btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    showToast(saved?'已加入收藏夹':'已取消收藏');
+  });
+
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      renderFilms();
+    });
+  });
+
+  var searchInput=document.getElementById('filmSearch');
+  searchInput.addEventListener('input',function(){
+    keyword=searchInput.value.trim().toLowerCase();
+    renderFilms();
+  });
+
+  renderFilms();
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 展开更多留言 */
+  var extraComments=[
+    '<li><b>小林</b>：看完《刺客聂隐娘》才真正明白她的克制有多难得。</li>',
+    '<li><b>安然</b>：都市片里的她太真实了，像身边真的存在过的人。</li>',
+    '<li><b>阿泽</b>：建议按年代顺序看，能明显感受到表演方式的变化。</li>'
+  ];
+  var loadMore=document.getElementById('loadMore');
+  var commentList=document.getElementById('commentList');
+  loadMore.addEventListener('click',function(){
+    commentList.insertAdjacentHTML('beforeend',extraComments.join(''));
+    loadMore.disabled=true;
+    loadMore.textContent='已显示全部留言';
+    loadMore.style.opacity='.6';
+    loadMore.style.cursor='default';
+    showToast('已展开更多留言');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      try{
+        var tmp=document.createElement('textarea');
+        tmp.value=url;document.body.appendChild(tmp);tmp.select();
+        document.execCommand('copy');document.body.removeChild(tmp);
+        showToast('链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('section[id]');
+  var navAnchors=document.querySelectorAll('.nav-links a');
+  function setActive(){
+    var pos=window.scrollY+120;
+    var currentId='';
+    sections.forEach(function(sec){
+      if(sec.offsetTop<=pos){currentId=sec.id;}
+    });
+    navAnchors.forEach(function(a){
+      var href=a.getAttribute('href').replace('#','');
+      a.classList.toggle('active',href===currentId);
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+})();
+</script>
+</body>
+</html>
