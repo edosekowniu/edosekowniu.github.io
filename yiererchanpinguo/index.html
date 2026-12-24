@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一二二产品国色_国风文创设计品牌_东方美学国色礼盒</title>
+<meta name="description" content="一二二产品国色，专注东方美学与国风文创设计，涵盖国色礼盒、香氛器物、丝绸织物与色彩美学课程，以传统色系打造当代生活方式品牌。">
+<meta name="keywords" content="一二二产品国色,国风文创,东方美学,国色礼盒,传统色,香氛器物,丝绸织物">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="一二二产品国色_国风文创设计品牌_东方美学国色礼盒">
+<meta property="og:description" content="一二二产品国色以中国传统色为根基，打造国色礼盒、香氛器物与丝绸织物，让东方美学走进当代生活方式。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.guose122.com/">
+<style>
+:root{
+  --ink:#1e2630;
+  --ink-soft:#3c4a5a;
+  --paper:#f4f6f8;
+  --paper-2:#e9eef3;
+  --brand:#1f6f7a;
+  --brand-deep:#144d57;
+  --brand-light:#d7e8ea;
+  --cinnabar:#b8462f;
+  --gold:#b89a5a;
+  --line:#d3dce4;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,40,60,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--cinnabar);}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;letter-spacing:.05em;font-size:1.12rem;color:var(--brand-deep);}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--cinnabar));
+  color:#fff;font-size:.86rem;font-weight:700;
+}
+.nav-links{display:flex;gap:1.4rem;align-items:center;list-style:none;margin:0;padding:0;}
+.nav-links a{font-size:.94rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--brand-deep);border-bottom-color:var(--brand);}
+.menu-btn{
+  display:none;background:var(--brand-deep);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.menu-btn:hover{background:var(--cinnabar);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,var(--brand-deep),var(--brand) 55%,#2c8b93);
+  color:#fff;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at center,rgba(255,255,255,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.75rem,4.4vw,3rem);line-height:1.32;margin:.4rem 0 1rem;letter-spacing:.02em;}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.28rem .8rem;border-radius:99px;
+}
+.hero p{color:#e6f2f3;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:99px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--cinnabar);color:#fff;}
+.btn-primary:hover{background:#a03c27;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.25);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s;}
+.hero-figure:hover img{transform:scale(1.05);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;list-style:none;padding:0;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats span{font-size:.82rem;color:#cfe5e7;}
+
+/* Section common */
+section.block{padding:clamp(2.4rem,6vw,4.6rem) 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head .tag{color:var(--cinnabar);font-size:.8rem;letter-spacing:.2em;font-weight:700;}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2.1rem);margin:.3rem 0 .7rem;line-height:1.4;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:var(--paper-2);}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:99px;
+  padding:.34rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep);}
+.search-box{display:flex;gap:.5rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:99px;padding:.42rem 1rem;font-size:.9rem;font-family:inherit;
+  background:#fff;min-width:9.5rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;}
+.search-hint{font-size:.84rem;color:var(--ink-soft);margin:-.9rem 0 1.2rem;min-height:1.4em;}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card .thumb{position:relative;overflow:hidden;}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,38,48,.78);color:#fff;
+  font-size:.74rem;padding:.15rem .6rem;border-radius:99px;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.5;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);}
+.price{color:var(--cinnabar);font-weight:700;font-size:.95rem;}
+.mini-actions{display:flex;gap:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.22rem .68rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:#fbe6e2;border-color:var(--cinnabar);color:var(--cinnabar);}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.about-grid h3{margin-top:0;}
+.about-grid p{color:var(--ink-soft);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem;}
+.check-list li{position:relative;padding-left:1.5rem;color:var(--ink-soft);}
+.check-list li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:.75rem;top:.4rem;}
+
+/* Timeline / process */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+.timeline li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.25s;}
+.timeline li:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.timeline .num{display:inline-block;font-size:.78rem;font-weight:700;color:#fff;background:var(--brand);border-radius:6px;padding:.1rem .5rem;letter-spacing:.08em;}
+.timeline h3{font-size:1.02rem;margin:.7rem 0 .4rem;}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem;}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.news-main img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.news-main .inner{padding:1.3rem 1.4rem 1.5rem;}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.news-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:.25s;}
+.news-list li:hover{border-color:var(--gold);transform:translateX(4px);}
+.news-list time{font-size:.78rem;color:var(--cinnabar);letter-spacing:.06em;}
+.news-list strong{display:block;font-size:.98rem;margin:.2rem 0;}
+.news-list p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;font-size:.98rem;
+  font-weight:600;color:var(--ink);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q span{color:var(--cinnabar);font-weight:700;transition:transform .25s;}
+.faq-item.open .faq-q span{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* Subscribe / CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#2c8b93);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta p{color:#dcf0f1;margin:0;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1;min-width:10rem;border:0;border-radius:99px;padding:.7rem 1.1rem;font-family:inherit;font-size:.92rem;
+}
+.form-msg{font-size:.85rem;color:#ffe9a8;min-height:1.4em;margin-top:.5rem;}
+
+/* Footer */
+footer.site{background:#1a232c;color:#b9c6d2;padding:2.6rem 0 1.4rem;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.05em;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem;}
+footer a{color:#b9c6d2;}
+footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;}
+
+/* Back to top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;border:0;border-radius:50%;
+  width:2.9rem;height:2.9rem;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--cinnabar);}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);z-index:80;
+  background:rgba(26,35,44,.94);color:#fff;padding:.6rem 1.2rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .news-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#f4f6f8;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;padding:.4rem 1rem 1rem;
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{width:100%;}
+  .nav-links a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line);}
+  .hero-grid{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .grid{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="一二二产品国色 首页">
+      <span class="mark">一二二</span>一二二产品国色
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products">国色产品</a></li>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#craft">工艺色彩</a></li>
+        <li><a href="#news">国色资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系定制</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Orientation Beauty · Since 2016</span>
+        <h1>一二二产品国色：以东方传统色，重塑当代生活器物</h1>
+        <p>一二二产品国色是一个围绕中国传统文化色谱建立的设计品牌。我们从矿石、植物与古籍中提取色彩，把天青、月白、胭脂、松花、藕荷等传统色，转化为可触摸、可使用、可长期陪伴的国色礼盒、香氛器物与丝绸织物。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览国色系列</a>
+          <a class="btn btn-ghost" href="#brand">了解品牌故事</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>122</strong><span>组传统色卡整理</span></li>
+          <li><strong>9年</strong><span>国风设计沉淀</span></li>
+          <li><strong>36城</strong><span>线下体验合作空间</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="一二二产品国色国风礼盒与丝绸织物陈列" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PRODUCTS</span>
+        <h2>国色产品系列：从礼盒到日常器物</h2>
+        <p>一二二产品国色将传统色体系拆解为三条产品线：以礼赠为场景的国色礼盒、以居家氛围为场景的香氛器物、以穿着体验为场景的丝绸织物。每一件产品都标注了对应的传统色名与来源出处。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="产品分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="gift">国色礼盒</button>
+          <button class="chip" data-filter="scent">香氛器物</button>
+          <button class="chip" data-filter="silk">丝绸织物</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索国色产品</label>
+          <input id="searchInput" type="search" placeholder="搜索色名或产品…" autocomplete="off">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="gift" data-key="天青 礼盒 瓷器 国色">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513708927688-890a3d4c1e1e?auto=format&fit=crop&w=700&q=80" alt="天青釉国色礼盒套装瓷器与棉麻包装" loading="lazy" width="700" height="437">
+            <span class="badge">国色礼盒</span>
+          </div>
+          <div class="card-body">
+            <h3>天青·霁色礼盒</h3>
+            <p>取宋代汝窑天青釉色，礼盒内含茶器三件、香囊一枚与手工染色包装纸，适合节庆与商务赠送。</p>
+            <div class="card-foot">
+              <span class="price">￥860 起</span>
+              <span class="mini-actions">
+                <button class="mini-btn like" data-count="128">赞 128</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scent" data-key="月白 香氛 线香 陶瓷 器物">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1602874801006-e26e2a882b4c?auto=format&fit=crop&w=700&q=80" alt="月白色陶瓷香器和线香国风香氛器物" loading="lazy" width="700" height="437">
+            <span class="badge">香氛器物</span>
+          </div>
+          <div class="card-body">
+            <h3>月白·素瓷香器</h3>
+            <p>以月白色素瓷为器身，搭配松烟、沉水、白檀三款线香，气味清正不腻，适合书房与茶室使用。</p>
+            <div class="card-foot">
+              <span class="price">￥480 起</span>
+              <span class="mini-actions">
+                <button class="mini-btn like" data-count="96">赞 96</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="silk" data-key="胭脂 丝巾 丝绸 织物 真丝">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=80" alt="胭脂色真丝围巾的国风丝绸织物细节" loading="lazy" width="700" height="437">
+            <span class="badge">丝绸织物</span>
+          </div>
+          <div class="card-body">
+            <h3>胭脂·真丝长巾</h3>
+            <p>选用5A级桑蚕丝，植物染胭脂色调，边缘手工卷边，图案取自敦煌藻井纹样，四季可用。</p>
+            <div class="card-foot">
+              <span class="price">￥620 起</span>
+              <span class="mini-actions">
+                <button class="mini-btn like" data-count="214">赞 214</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-key="松花 茶 礼盒 器物 国色">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80" alt="松花绿色国色茶礼盒与茶具组合" loading="lazy" width="700" height="437">
+            <span class="badge">国色礼盒</span>
+          </div>
+          <div class="card-body">
+            <h3>松花·四时茶匣</h3>
+            <p>以松花色为主视觉，内含四款节气茶与一只粗陶杯，附赠手写色卡一枚，讲述色彩与节气的关系。</p>
+            <div class="card-foot">
+              <span class="price">￥398 起</span>
+              <span class="mini-actions">
+                <button class="mini-btn like" data-count="77">赞 77</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scent" data-key="郁金 烛 香氛 器物 国色">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=80" alt="郁金色香氛蜡烛与黄铜烛台器物" loading="lazy" width="700" height="437">
+            <span class="badge">香氛器物</span>
+          </div>
+          <div class="card-body">
+            <h3>郁金·黄铜香烛</h3>
+            <p>郁金色黄铜烛台搭配大豆蜡香烛，香气为陈皮、琥珀与檀香复合调，燃烧时长约45小时。</p>
+            <div class="card-foot">
+              <span class="price">￥328 起</span>
+              <span class="mini-actions">
+                <button class="mini-btn like" data-count="143">赞 143</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="silk" data-key="藕荷 睡袍 丝绸 织物 家居">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=700&q=80" alt="藕荷色丝绸家居服套装的面料与剪裁" loading="lazy" width="700" height="437">
+            <span class="badge">丝绸织物</span>
+          </div>
+          <div class="card-body">
+            <h3>藕荷·丝绒家居袍</h3>
+            <p>藕荷色丝绒与真丝混纺，宽松落肩剪裁，内衬素缎，适合秋冬居家与旅居场景穿着。</p>
+            <div class="card-foot">
+              <span class="price">￥980 起</span>
+              <span class="mini-actions">
+                <button class="mini-btn like" data-count="61">赞 61</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">BRAND</span>
+        <h2>品牌理念：让国色回到日常，而不是停在博物馆</h2>
+        <p>一二二产品国色相信，传统色的价值不在于被供奉，而在于被使用。我们做的工作，是把古籍中的色名重新翻译成今天的生活语言。</p>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&fit=crop&w=900&q=80" alt="一二二产品国色工作室内设计师整理传统色卡与打样面料" loading="lazy" width="900" height="675">
+        <div>
+          <h3>从色名到实物，我们走完每一道工序</h3>
+          <p>品牌名中的“一二二”，来自我们最早整理的一批传统色样本编号。起初只是设计师之间的色彩备忘，后来逐渐扩展成涵盖矿物色、植物染、釉色与织色的完整色库。今天，这套色库既服务于产品开发，也向独立设计师和院校开放授权。</p>
+          <p>在材料选择上，我们坚持可追溯原则：丝绸来自浙江与四川的合作工坊，陶瓷由景德镇小窑口烧制，香材则与云南、福建的种植户长期合作。每一批次都会留下染色记录与烧成温度，让颜色有据可查。</p>
+          <ul class="check-list">
+            <li>色彩来源公开：每个色名标注古籍出处与配比思路</li>
+            <li>材料可追溯：织物、陶瓷、香材均有产地与批次记录</li>
+            <li>小批量生产：每款产品控制在限定数量，减少库存浪费</li>
+            <li>可持续包装：以再生纸与棉布袋为主，减少塑料使用</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CRAFT</span>
+        <h2>工艺与色彩：一块面料如何变成国色</h2>
+        <p>一二二产品国色的色彩体系并非照搬古谱，而是经过反复打样与验证。以下是我们从植物染色到成品出厂的四个关键环节。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="num">01</span>
+          <h3>色样采集</h3>
+          <p>从《天工开物》《营造法式》及地方染坊口述记录中采集色名，整理成可对照的色卡样本，标注明度与饱和度区间。</p>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <h3>材料试验</h3>
+          <p>针对不同基材进行小样试染，植物染与矿物颜料并行测试，记录显色差异，筛出稳定且耐洗的配方。</p>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <h3>器物成型</h3>
+          <p>陶瓷部分采用手工拉坯与素烧，釉色调配以氧化焰还原结合；织物部分以手工裁剪与卷边收口，保留面料呼吸感。</p>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <h3>质检与编号</h3>
+          <p>每件成品经过色差比对与尺寸复核，附独立编号卡与色彩说明卡，方便用户查阅该件产品对应的传统色来源。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">JOURNAL</span>
+        <h2>国色资讯与品牌动态</h2>
+        <p>关于一二二产品国色的展览、合作、新品与色学研究，都会在这里留下记录。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=900&q=80" alt="一二二产品国色秋季国色主题展览现场陈列" loading="lazy" width="900" height="506">
+          <div class="inner">
+            <h3>秋季国色主题展在杭州开展，十二组传统色实物同台</h3>
+            <p>本次展览以“天青、月白、松花、藕荷”等十二组传统色为线索，陈列一二二产品国色的礼盒、香器与丝织作品，同时展出原始色卡与染色记录手稿。展厅设置了可触摸的材质标本区，观众可以现场比较植物染与矿物染在光线下的差别。</p>
+            <p style="color:#8a97a6;font-size:.85rem;margin-top:.7rem">2026年11月18日 · 品牌活动</p>
+          </div>
+        </article>
+        <ul class="news-list">
+          <li>
+            <time>2026-11-06</time>
+            <strong>“藕荷”丝绒系列完成冬季补货</strong>
+            <p>受订单量影响，藕荷色丝绒家居袍完成第二批生产，新增两个尺码，面料手感较首批更柔和。</p>
+          </li>
+          <li>
+            <time>2026-10-22</time>
+            <strong>与江南茶空间达成联名礼盒合作</strong>
+            <p>双方以“四时茶匣”为基础，共同开发节气限定包装，预计在明年春季上线。</p>
+          </li>
+          <li>
+            <time>2026-09-30</time>
+            <strong>色库授权计划开放第二批申请</strong>
+            <p>面向独立设计师与院校开放传统色样本授权，首批已覆盖服饰、家居与包装三个方向。</p>
+          </li>
+          <li>
+            <time>2026-09-12</time>
+            <strong>黄铜香烛系列获年度器物设计推荐</strong>
+            <p>评审提及该系列在金属色与蜡质光泽之间的平衡，以及可重复使用的烛台结构设计。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于一二二产品国色的购买、定制与养护问题，集中整理如下。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国色礼盒可以企业定制吗？<span>+</span></button>
+          <div class="faq-a"><p>可以。一二二产品国色支持礼盒外观、卡片文案与内配产品的组合定制，起订量通常为50套。定制周期约三到四周，旺季会适当延长，建议提前沟通排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">真丝织物应该如何日常养护？<span>+</span></button>
+          <div class="faq-a"><p>建议低温手洗，使用中性洗涤剂，避免长时间浸泡与暴晒。真丝与丝绒类产品清洗后应平铺阴干，收纳时保持干燥通风，减少折叠压痕。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">传统色在不同批次间会有色差吗？<span>+</span></button>
+          <div class="faq-a"><p>植物染与手工釉色天然存在细微差异，这也是手工器物的特征。一二二产品国色会通过色卡比对控制色差范围，并在说明卡上标注批次信息与显色特点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">香氛器物适合放在哪些空间？<span>+</span></button>
+          <div class="faq-a"><p>月白素瓷香器适合书房、茶室等需要安静氛围的空间；郁金黄铜香烛更适合客厅、玄关。使用时注意远离窗帘与儿童，保持房间适当通风。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否提供线下体验或试色服务？<span>+</span></button>
+          <div class="faq-a"><p>目前有三十余家合作体验空间分布在主要城市，可现场查看实物与色卡。部分空间支持预约试色，建议先通过下方表单登记时间与城市。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>预约国色体验与定制咨询</h2>
+          <p>留下您的邮箱，我们会发送最新国色色卡目录、体验空间清单与定制报价说明。也可以通过页面底部入口复制链接，分享给需要的朋友。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱</label>
+            <input id="email" type="email" placeholder="请输入您的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">预约登记</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+          <div style="margin-top:.8rem;display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+            <button class="btn btn-ghost" id="copyBtn" type="button">复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>一二二产品国色</h4>
+        <p style="font-size:.88rem;margin:0">以中国传统色为根基的东方美学文创品牌，专注国色礼盒、香氛器物与丝绸织物的设计与生产。</p>
+      </div>
+      <div>
+        <h4>产品线</h4>
+        <ul>
+          <li><a href="#products">国色礼盒</a></li>
+          <li><a href="#products">香氛器物</a></li>
+          <li><a href="#products">丝绸织物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌信息</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#craft">工艺色彩</a></li>
+          <li><a href="#news">国色资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">定制咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一二二产品国色 · 东方美学国色品牌</span>
+      <span>本站内容用于品牌展示，产品图片仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"一二二产品国色",
+  "alternateName":"国色",
+  "description":"一二二产品国色是以中国传统色为核心的东方美学文创品牌，产品包括国色礼盒、香氛器物与丝绸织物。",
+  "url":"https://www.guose122.com/",
+  "foundingDate":"2016",
+  "slogan":"以东方传统色，重塑当代生活器物",
+  "sameAs":[]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一二二产品国色",
+  "url":"https://www.guose122.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guose122.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = !kw || key.indexOf(kw) > -1;
+      var ok = okCat && okKw;
+      card.style.display = ok ? '' : 'none';
+      card.style.opacity = ok ? '1' : '0';
+      if(ok) shown++;
+    });
+    if(kw){
+      searchHint.textContent = shown > 0 ? '找到 ' + shown + ' 款与「' + searchInput.value.trim() + '」相关的国色产品。' : '没有找到匹配的国色产品，试试“天青”“香氛”“礼盒”等关键词。';
+    } else if(currentFilter !== 'all'){
+      searchHint.textContent = '当前筛选：' + document.querySelector('.chip.active').textContent + '，共 ' + shown + ' 款产品。';
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      count = liked ? count + 1 : count - 1;
+      btn.setAttribute('data-count', count);
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + count;
+      showToast(liked ? '已为这件国色产品点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入国色收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 表单 */
+  var form = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      return;
+    }
+    formMsg.textContent = '预约登记成功，国色色卡目录将发送至 ' + email + '。';
+    form.reset();
+    showToast('预约登记成功');
+  });
+
+  /* 分享 / 复制 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('国色页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'一二二产品国色', text:'东方美学国色品牌，国色礼盒、香氛器物与丝绸织物', url:window.location.href}).catch(function(){});
+    } else {
+      showToast('分享提示：请点击“复制链接”后粘贴给好友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var linkMap = {};
+  document.querySelectorAll('.nav-links a').forEach(function(a){
+    var id = a.getAttribute('href').replace('#','');
+    linkMap[id] = a;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          Object.keys(linkMap).forEach(function(k){ linkMap[k].classList.remove('active'); });
+          var a = linkMap[en.target.id];
+          if(a){ a.classList.add('active'); }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
